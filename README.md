@@ -6,7 +6,6 @@ This project is built using MediaPipe and Python to perform real-time computer v
 The goal of this project is to understand real-time detection, landmark tracking, and computer vision fundamentals.
 
 🚀 Features
-
 ✅ Real-time detection using webcam
 
 ✅ Landmark tracking
