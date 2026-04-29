@@ -11,7 +11,6 @@ The goal of this project is to understand real-time detection, landmark tracking
 ✅ Landmark tracking
 
 ✅ High accuracy and fast processing
-
 ✅ Easy-to-understand implementation
 
 ✅ Built using OpenCV and MediaPipe
